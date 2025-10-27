@@ -1,0 +1,421 @@
+/* .{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.bg-dark{
+	background-color: #75767B;
+}
+
+
+.mt-50{
+	margin-top: 50px;
+}
+#canvas{
+    border: 2px solid black;
+} */
+
+
+/* static/css/style.css
+   Styles for Car Price Predictor (Bootstrap 4)
+   Clean, modern, mobile-first, accessible.
+*/
+
+
+
+
+/* :root{
+  --bg:#0b1020;
+  --card:#0f1724;
+  --muted:#9aa3b2;
+  --accent:#4f9ef5;
+  --glass: rgba(255,255,255,0.04);
+  --danger:#e55353;
+  --success:#3fc07f;
+  --radius:14px;
+}
+
+
+html,body{height:100%;}
+body{
+  background: linear-gradient(180deg, var(--bg) 0%, #071028 60%);
+  color: #e6eef8;
+  font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  padding: 2.5rem 1rem;
+}
+
+.container{max-width:980px}
+
+
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border: 1px solid rgba(255,255,255,0.04);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 30px rgba(3,10,20,0.6);
+  overflow: hidden;
+}
+
+.card-header{
+  background: linear-gradient(90deg, rgba(79,158,245,0.12), rgba(63,192,127,0.07));
+  border: 1px solid rgba(255,255,255,0.06);
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+  padding: 1.6rem 1.25rem;
+}
+
+.card-header h1{
+  margin:0;
+  font-size:1.6rem;
+  letter-spacing: -0.02em;
+  color: #f4063d;
+  font-weight:600;
+}
+
+.card-body{
+  padding:1.6rem;
+}
+
+
+.form-group{margin-bottom:1.2rem}
+label b{color:#030910}
+
+.selectpicker.form-control,
+.form-control{
+  background: linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.008));
+  border: 1px solid rgba(255,255,255,0.06);
+  color: #010710;
+  border-radius: 10px;
+  padding: .65rem .9rem;
+  height: auto;
+  transition: box-shadow .18s ease, transform .08s ease;
+}
+
+.selectpicker.form-control:focus,
+.form-control:focus{
+  outline: none;
+  box-shadow: 0 6px 22px rgba(79,158,245,0.12);
+  transform: translateY(-1px);
+  border-color: rgba(79,158,245,0.75);
+}
+
+
+#kilo_driven::placeholder{color:var(--muted)}
+
+
+.btn{
+  border-radius: 10px;
+  padding: .6rem .9rem;
+  font-weight:600;
+  letter-spacing:0.01em;
+}
+
+.btn-primary{
+  background: linear-gradient(90deg,var(--accent), #49c08f);
+  border: none;
+  box-shadow: 0 8px 20px rgba(79,158,245,0.15);
+}
+
+.btn-primary:hover{
+  filter:brightness(.98);
+  transform: translateY(-2px);
+}
+
+
+#prediction{
+  display:inline-block;
+  background: linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.015));
+  padding: .6rem 1rem;
+  border-radius: 12px;
+  border:1px solid rgba(255,255,255,0.03);
+  color:yellowgreen;
+  font-weight:700;
+  font-size:1.1rem;
+  box-shadow: inset 0 -6px 18px rgba(0,0,0,0.35);
+}
+
+
+h5{color:var(--muted);font-weight:500}
+
+
+@media (max-width:575px){
+  .card{padding:0}
+  .card-header h1{font-size:1.25rem}
+  .form-group{margin-bottom:.9rem}
+}
+
+
+.mt-50{margin-top:50px}
+
+
+:focus{outline: none}
+:focus-visible{box-shadow: 0 0 0 4px rgba(79,158,245,0.14); border-radius:8px}
+
+
+@keyframes popIn{from{opacity:0; transform:translateY(-6px)} to{opacity:1; transform:none}}
+select option{animation: popIn .18s ease}
+
+
+.footer-spacer{height:2rem}
+
+
+.form-control.invalid{border-color: var(--danger); box-shadow: 0 6px 18px rgba(229,83,83,0.08)}
+
+
+.form-control.valid{border-color: var(--success)}
+
+
+select{font-size:0.98rem}
+
+
+label{display:block; margin-bottom:0.5rem} */
+
+
+
+
+
+/* static/css/style.css
+   Styles for Car Price Predictor (Bootstrap 4)
+   Clean, modern, mobile-first, accessible.
+   Added subtle animated background, card entrance, hover lift, and a "backside" glow effect using pseudo-elements.
+*/
+/* static/css/style.css
+   Lamborghini / luxury car form look (matches the screenshot layout)
+   - Deep tinted background
+   - Large serif labels, cream input fields
+   - Left hero image area (place SVG/PNG at static/images/lamborghini-left.png)
+   - Two-column form with roomy spacing and prominent buttons
+   - Responsive down to mobile
+*/
+
+/* Theme tokens */
+:root{
+  --page-bg-1: #521014;      /* deep wine/red shadow (useful for richness) */
+  --page-bg-2: #170909;      /* near-black base */
+  --panel-bg: rgba(255,255,255,0.02);
+  --input-bg: #f8efe6;       /* cream input background */
+  --label-color: #d72561;    /* warm pale text for labels */
+  --muted: #e0c7c6;          /* muted label / helper text */
+  --accent: #3bc7e3;         /* gold accent (Lambo-like) */
+  --accent-dark:#c49a00;
+  --btn-text: #120b06;
+  --radius: 10px;
+  --max-width:1200px;
+  --gutter: 28px;
+  --serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --sans: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+
+/* Page base */
+html,body{height:100%; margin:0;}
+body{
+  min-height:100vh;
+  font-family: var(--sans);
+  background: linear-gradient(180deg, var(--page-bg-2) 0%, var(--page-bg-1) 55%);
+  color:#f3b029;
+  padding:30px;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* Center container */
+.wine-hero{
+  max-width: var(--max-width);
+  margin: 30px auto;
+  padding: 50%;
+}
+
+/* Layout: left visual + right form */
+.hero-inner{
+  display:flex;
+  gap:var(--gutter);
+  align-items:center;
+  justify-content:center;
+}
+
+/* Left image (hero visual) */
+.left-visual{
+  flex: 0 0 420px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  user-select:none;
+  -webkit-user-drag:none;
+}
+.left-visual img{
+  width:100%;
+  max-width:420px;
+  height:auto;
+  object-fit:contain;
+  transform: translateY(6px);
+  filter: drop-shadow(0 30px 60px rgba(0,0,0,0.6));
+}
+
+/* Right panel (form) */
+.form-panel{
+  flex:1;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.008));
+  border-radius: var(--radius);
+  padding:30px 30px;
+  box-shadow: 0 18px 60px rgba(0,0,0,0.65);
+  position:relative;
+  overflow:visible;
+}
+
+/* Decorative soft glow behind panel */
+.form-panel::before{
+  content:"";
+  position:absolute;
+  left:-12%;
+  top:-28%;
+  width:140%;
+  height:160%;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(255,215,0,0.04), transparent 12%),
+    radial-gradient(circle at 88% 82%, rgba(0,200,120,0.02), transparent 12%);
+  filter: blur(36px);
+  z-index:-1;
+  transform: rotate(6deg);
+  pointer-events:none;
+}
+
+/* Title */
+.form-panel-inner .title{
+  font-family: var(--serif);
+  color: var(--accent);
+  font-size: 30px;
+  margin: 0 0 8px 0;
+  letter-spacing: 0.6px;
+  line-height:1.05;
+}
+
+/* Two-column inner layout */
+.two-cols{
+  display:flex;
+  gap: 24px;
+  margin-top:14px;
+}
+.two-cols .col{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  gap: 18px;
+}
+
+/* Labels - large serif, like screenshot */
+label{
+  display:block;
+  color: var(--label-color);
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight:600;
+  margin-bottom:6px;
+  text-shadow: 0 1px 0 rgba(0,0,0,0.45);
+}
+
+/* Input / select styling - cream boxes */
+.form-control{
+  background: var(--input-bg);
+  color:#0d0b09;
+  border-radius: 8px;
+  padding: 12px 14px;
+  border: none;
+  font-size: 16px;
+  box-shadow: inset 0 -8px 16px rgba(0,0,0,0.06);
+  -webkit-appearance:none;
+  appearance:none;
+}
+
+/* Bigger text/placeholder feel like screenshot */
+.form-control::placeholder{
+  color:#0a93e8;
+  font-weight:600;
+}
+
+/* Buttons row */
+.btn-row{
+  display:flex;
+  gap:12px;
+  justify-content:flex-end;
+  margin-top:10px;
+}
+
+/* Primary gold button */
+.btn-primary{
+  background: linear-gradient(90deg, var(--accent), var(--accent-dark));
+  color: var(--btn-text);
+  border: none;
+  padding: 12px 18px;
+  font-weight:800;
+  border-radius:8px;
+  box-shadow: 0 10px 30px rgba(196,154,0,0.12);
+  cursor:pointer;
+  transition: transform .14s ease, box-shadow .14s ease;
+}
+
+/* Outline/clear button */
+.btn-outline-light{
+  background: transparent;
+  color: var(--label-color);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 12px 18px;
+  border-radius:8px;
+  font-weight:700;
+  cursor:pointer;
+}
+
+/* Button hover effects */
+.btn-primary:hover{ transform: translateY(-2px); box-shadow: 0 18px 46px rgba(196,154,0,0.18); }
+.btn-outline-light:hover{ transform: translateY(-2px); opacity:0.95; }
+
+/* Prediction output (right aligned) */
+.prediction-row{ margin-top:18px; text-align:right; }
+#prediction{
+  display:inline-block;
+  background: rgba(1, 246, 176, 0.48);
+  padding:10px 16px;
+  border-radius:8px;
+  color:#f20212;
+  font-weight:800;
+  font-size:15px;
+  box-shadow: inset 0 -6px 12px rgba(0,0,0,0.35);
+}
+
+/* Form spacing small helpers */
+label b { font-weight:800; }
+.form-group{ margin-bottom: 10px; }
+
+/* Accessibility focus */
+.form-control:focus, .btn:focus{ outline:none; box-shadow: 0 0 0 4px rgba(255,215,0,0.07); }
+
+/* Small screen responsiveness */
+@media (max-width: 920px){
+  .hero-inner{ flex-direction:column-reverse; align-items:center; gap:20px; }
+  .left-visual{ width: 100%; max-width:360px; order:2; }
+  .form-panel{ width:100%; order:1; padding:20px; }
+  .two-cols{ flex-direction:column; gap:12px; }
+  label{ font-size:18px; }
+  .form-panel-inner .title{ font-size:22px; }
+}
+
+/* Very small screens */
+@media (max-width: 420px){
+  :root{ --gutter: 16px; }
+  .left-visual img{ max-width:320px; }
+  .form-control{ padding:10px 12px; font-size:15px; }
+  .btn-primary, .btn-outline-light{ padding:10px 14px; font-size:14px; }
+  label{ font-size:16px; }
+}
+
+/* Optional: subtle entry animation for panel and image */
+@keyframes panelFadeUp{
+  from{ opacity:0; transform: translateY(14px) scale(.997); }
+  to{ opacity:1; transform: translateY(0) scale(1); }
+}
+.form-panel{ animation: panelFadeUp .6s cubic-bezier(.2,.9,.2,1) both; }
+.left-visual img{ animation: panelFadeUp .9s cubic-bezier(.2,.9,.2,1) both; }
+
+/* Helper: keep selects consistent across browsers */
+select.form-control{ -webkit-appearance:none; appearance:none; background-image: linear-gradient(45deg, transparent 50%, #000 50%), linear-gradient(135deg, #000 50%, transparent 50%); background-position: calc(100% - 18px) calc(1em + 2px), calc(100% - 13px) calc(1em + 2px); background-size: 6px 6px, 6px 6px; background-repeat: no-repeat; padding-right:36px; }
+
